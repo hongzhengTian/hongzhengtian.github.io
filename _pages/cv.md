@@ -53,7 +53,7 @@ The one-page resume focuses on compiler and heterogeneous computing roles.
 CORSA Lab, UCI; initiated during the 2023 HPE internship.
 Advisor: Prof. Sitao Huang. Mentor: Dr. Alok Mishra (Hewlett Packard Labs). Role: Sole developer.
 
-- Built an MLIR-based compiler for NumPy programs: a custom dialect (38 ops) and 31 passes on top of upstream bufferization, lowering to six CPU/GPU code-generation routes (LLVM, OpenMP CPU/GPU, EmitC C++, and NVVM).
+- Built an MLIR-based compiler for NumPy programs: a custom dialect (40 ops) and 34 passes on top of upstream bufferization, lowering to six CPU/GPU code-generation routes (LLVM, OpenMP CPU/GPU, EmitC C++, and NVVM).
 - Passes strict validation on all 53 evaluated NPBench programs on both CPU and GPU, compared with 47 and 45 for DaCe; evaluated against NumPy, Numba, DaCe, CuPy, and JAX [U1].
 - Designed region-level storage and placement analyses that prove loop independence and keep buffers GPU-resident across control flow; implemented GPU thread-block mapping and thread-count-independent deterministic reductions.
 - Implemented stream and scratch-buffer reuse in the CUDA runtime and analysis-guided execution ordering that chooses between whole-call submission and segmented synchronization.
